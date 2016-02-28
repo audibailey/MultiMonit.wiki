@@ -15,27 +15,27 @@
 
 1. Update APT
 
-    sudo apt-get update
+    `sudo apt-get update`
 
 2. Install the needed software packages
 
-    sudo apt-get install build-essential python2.7 python-dev git python-pip libyaml-dev
+    `sudo apt-get install build-essential python2.7 python-dev git python-pip libyaml-dev`
 
 3. PIP install Python Modules
 
-    sudo pip install jinja2 cherrypy markupsafe PyYAML
+    `sudo pip install jinja2 cherrypy markupsafe PyYAML`
 
 4. Clone the git repository (install MultiMonit)
 
-    sudo git clone git://github.com/desgyz/MultiMonit.git /opt/MultiMonit
+    `sudo git clone git://github.com/desgyz/MultiMonit.git /opt/MultiMonit`
 
 5. Fix MultiMonit Permissions to avoid problems
 
-    sudo chown -R user:group /opt/MultiMonit
+    `sudo chown -R user:group /opt/MultiMonit`
 
 6. Run MultiMonit
 
-    sudo python2.7 /opt/MultiMonit/multimonit.py
+    `sudo python2.7 /opt/MultiMonit/multimonit.py`
 
 Goto ip-address:3005 for the setup to begin.
 
