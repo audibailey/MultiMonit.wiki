@@ -13,18 +13,18 @@
 
 ## Instructions for Debian/Ubuntu:
 
-    1. sudo apt-get update
+    sudo apt-get update
 
-    2. sudo apt-get install build-essential python2.7 python-dev git python-pip libyaml-dev
+    sudo apt-get install build-essential python2.7 python-dev git python-pip libyaml-dev
 
-    3. sudo pip install jinja2 cherrypy markupsafe PyYAML
+    sudo pip install jinja2 cherrypy markupsafe PyYAML
 
-    4. sudo git clone git://github.com/desgyz/MultiMonit.git /opt/MultiMonit
+    sudo git clone git://github.com/desgyz/MultiMonit.git /opt/MultiMonit
 
-    5. sudo chown -R user:group /opt/MultiMonit
+    sudo chown -R user:group /opt/MultiMonit
 
-    6. sudo python2.7 /opt/MultiMonit/multimonit.py
+    sudo python2.7 /opt/MultiMonit/multimonit.py
 
-    7. Goto ip-address:3005 for the setup to begin.
+    Goto ip-address:3005 for the setup to begin.
 
-    8. The systemd and init.d are located in the script folder.
+    The systemd and init.d are located in the script folder.
