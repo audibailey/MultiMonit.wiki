@@ -39,4 +39,4 @@
 
 Goto ip-address:3005 for the setup to begin.
 
-The systemd and init.d are located in the script folder.
+The systemd and init.d are located in the scripts folder.
